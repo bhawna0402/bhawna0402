@@ -1,16 +1,19 @@
-## Hi there 👋
+## Tech Stack
 
-<!--
-**bhawna0402/bhawna0402** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql,mongodb,aws,docker,kubernetes&perline=10" />
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=terraform,ansible,grafana,prometheus,git,github,jenkins,githubactions,linux,vscode&perline=10" />
+</p>
 
-Here are some ideas to get you started:
+## GitHub Analytics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=bhawna0402&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=bhawna0402&show_icons=true&theme=radical&count_private=true&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhawna0402&layout=donut&theme=radical&hide_border=true" width="48%" />
+</p>
