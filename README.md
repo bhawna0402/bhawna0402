@@ -9,9 +9,3 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,git,github,jenkins,linux,vscode&perline=8" />
 </p>
-
-## Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=bhawna0402&theme=react-dark&hide_border=true&area=true" width="95%" />
-</p>
